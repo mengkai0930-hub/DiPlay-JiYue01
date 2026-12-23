@@ -1,7 +1,9 @@
 package com.shilapi.xcertplay
 
 import android.content.Context
+import android.content.Intent
 import android.content.pm.PackageInfo
+import android.graphics.Rect
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -27,22 +29,27 @@ class Jiyue01ProfileTest {
         assertFalse(Jiyue01Profile.isSixKComposite(0, 0))
     }
 
-    @Test fun fullSixKWindowNegotiatesOnlyTheCentreThird() {
-        assertEquals(Jiyue01Pane(left = 2160, top = 80, width = 2160, height = 760), Jiyue01Profile.pane(6480, 960))
+    @Test fun fullSixKWindowNegotiatesScreensTwoAndThreeOnly() {
+        assertEquals(Jiyue01Pane(left = 2160, top = 80, width = 4320, height = 760), Jiyue01Profile.pane(6480, 960))
     }
 
-    @Test fun widerAcceptedWindowsKeepTheSameCentrePane() {
-        val pane = Jiyue01Profile.pane(3900, 960)
-        assertEquals(2160, pane!!.width)
-        assertEquals(870, pane.left)
+    @Test fun widerAcceptedWindowsKeepTheRightmostTwoThirds() {
+        val pane = Jiyue01Profile.pane(5000, 960)
+        assertEquals(4320, pane!!.width)
+        assertEquals(680, pane.left)
         assertEquals(80, pane.top)
         assertEquals(760, pane.height)
+    }
+
+    @Test fun theRequestedTwoScreenTaskFillsItsOwnBounds() {
+        assertEquals(Jiyue01Pane(left = 0, top = 80, width = 4320, height = 760), Jiyue01Profile.pane(4320, 960))
+        assertEquals(Rect(2160, 0, 6480, 960), Jiyue01Profile.targetBounds())
     }
 
     @Test fun aSinglePaneWindowKeepsItsWidthAndStillClearsCarChrome() {
         assertEquals(Jiyue01Pane(left = 0, top = 80, width = 2160, height = 760), Jiyue01Profile.pane(2160, 960))
         assertEquals(Jiyue01Pane(left = 0, top = 80, width = 2032, height = 760), Jiyue01Profile.pane(2032, 960))
-        assertEquals(Jiyue01Pane(left = 0, top = 80, width = 2182, height = 760), Jiyue01Profile.pane(2183, 960))
+        assertEquals(Jiyue01Pane(left = 1, top = 80, width = 2182, height = 760), Jiyue01Profile.pane(2183, 960))
     }
 
     @Test fun insetsAndroidAlreadyAppliedAreNotSubtractedTwice() {
@@ -59,6 +66,8 @@ class Jiyue01ProfileTest {
         // inset for: keep the top 80 px free in the measured 760 px view.
         assertEquals(Jiyue01Pane(left = 0, top = 80, width = 2160, height = 680),
             Jiyue01Profile.pane(2160, 760, topInsetPx = 0, bottomInsetPx = 120))
+        assertEquals(Jiyue01Pane(left = 0, top = 0, width = 4320, height = 760),
+            Jiyue01Profile.pane(4320, 880, topInsetPx = 80, bottomInsetPx = 0))
     }
 
     @Test fun smallOrPortraitWindowsAreLeftToTheStockPath() {
@@ -71,6 +80,10 @@ class Jiyue01ProfileTest {
         assertEquals(300, physical.widthMm)
         assertEquals(106, physical.heightMm)
         assertEquals(88, Jiyue01Profile.physicalSizeMm(250, 2160, 760).heightMm)
+        val twoScreens = Jiyue01Profile.physicalSizeMm(300, 4320, 760)
+        assertEquals(600, twoScreens.widthMm)
+        assertEquals(106, twoScreens.heightMm)
+        assertEquals(500, Jiyue01Profile.physicalSizeMm(250, 4320, 760).widthMm)
     }
 
     @Test
@@ -101,5 +114,8 @@ class Jiyue01ProfileTest {
         Jiyue01Profile.setEnabled(context, true)
         AirPlayPersistence.saveHideTopBar(context, true)
         assertTrue(AirPlayPersistence.loadHideTopBar(context))
+        val options = Jiyue01Profile.launchOptions(context, Intent(context, CarPlayHostActivity::class.java))
+        assertTrue(options != null)
+        assertNull(Jiyue01Profile.launchOptions(context, Intent(context, DiPlayActivity::class.java)))
     }
 }

@@ -985,8 +985,8 @@
     <string name="settings_cluster_speedometer_vertical">速度计垂直位置</string>
     <string name="settings_cluster_speedometer_size">速度计大小</string>
     <string name="settings_cluster_speedometer_opacity">速度计不透明度</string>
-    <string name="settings_jiyue01_profile_experimental">极越 01 / 6K 中屏模式（实验性）</string>
-    <string name="settings_jiyue01_profile_experimental_description">保留原车上下栏，把 CarPlay 等比放入 6480×960 长屏中间的 2160 像素区域。受支持的极越 01 车机会自动启用；其他车型请保持关闭。切换后会重新连接 CarPlay。</string>
+    <string name="settings_jiyue01_profile_experimental">极越 01 / 6K 2、3 屏模式（实验性）</string>
+    <string name="settings_jiyue01_profile_experimental_description">保留原车上下栏，把 DiPlay / CarPlay 铺到 6480×960 长屏从左到右的第 2、3 屏（x=2160–6480），不占第 1 屏。受支持的极越 01 车机会自动启用；其他车型请保持关闭。切换后会重新连接 CarPlay。</string>
 
     <string name="settings_harman_fullscreen_experimental">哈曼车机全屏（实验性）</string>
     <string name="settings_harman_fullscreen_experimental_description">让 CarPlay 占用受支持哈曼车机的原厂侧栏区域。下次打开 CarPlay 窗口时生效；其他固件可能显示异常。</string>

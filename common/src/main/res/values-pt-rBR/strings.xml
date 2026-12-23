@@ -1001,8 +1001,8 @@
     <string name="settings_cluster_speedometer_vertical">Posição vertical do velocímetro</string>
     <string name="settings_cluster_speedometer_size">Tamanho do velocímetro</string>
     <string name="settings_cluster_speedometer_opacity">Opacidade do velocímetro</string>
-    <string name="settings_jiyue01_profile_experimental">Modo de tela central 6K para Jiyue 01 (experimental)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Mantenha as barras superior e inferior do carro visíveis e ajuste o CarPlay ao painel central de 2160 pixels de uma tela 6480×960. Detectado automaticamente em centrais Jiyue 01 compatíveis; deixe desativado em outros carros. Aplicar uma alteração reconecta o CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Modo de telas 2 e 3 em 6K para Jiyue 01 (experimental)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Mantenha as barras superior e inferior do carro visíveis e ajuste o DiPlay / CarPlay às telas 2 e 3 (x=2160–6480) do painel 6480×960, sem alterar a tela 1. Detectado automaticamente em centrais Jiyue 01 compatíveis; deixe desativado em outros carros. Aplicar uma alteração reconecta o CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Tela cheia em central Harman (experimental)</string>
     <string name="settings_harman_fullscreen_experimental_description">Deixa o CarPlay ocupar a área do painel lateral OEM em centrais Harman suportadas. Vale quando a janela do CarPlay abrir de novo; outros firmwares podem exibir incorretamente.</string>

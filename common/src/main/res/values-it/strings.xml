@@ -1002,8 +1002,8 @@
     <string name="settings_cluster_speedometer_vertical">Posizione verticale del tachimetro</string>
     <string name="settings_cluster_speedometer_size">Dimensione del tachimetro</string>
     <string name="settings_cluster_speedometer_opacity">Opacità del tachimetro</string>
-    <string name="settings_jiyue01_profile_experimental">Modalità schermo centrale 6K per Jiyue 01 (sperimentale)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Mantieni visibili le barre superiore e inferiore dell’auto e adatta CarPlay al pannello centrale da 2160 pixel di uno schermo 6480×960. Rilevato automaticamente sulle head unit Jiyue 01 supportate; lascialo disattivato sulle altre auto. Applicare una modifica riconnette CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Modalità schermi 2 e 3 su 6K per Jiyue 01 (sperimentale)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Mantieni visibili le barre superiore e inferiore dell’auto e disponi DiPlay / CarPlay sugli schermi 2 e 3 (x=2160–6480) del pannello 6480×960, lasciando intatto lo schermo 1. Rilevato automaticamente sulle head unit Jiyue 01 supportate; lascialo disattivato sulle altre auto. Applicare una modifica riconnette CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Schermo intero su head unit Harman (sperimentale)</string>
     <string name="settings_harman_fullscreen_experimental_description">Lascia che CarPlay occupi l’area del pannello laterale OEM su head unit Harman supportate. Si applica alla prossima apertura della finestra di CarPlay; altri firmware potrebbero visualizzare in modo errato.</string>

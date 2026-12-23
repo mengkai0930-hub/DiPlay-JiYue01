@@ -925,8 +925,8 @@
     <string name="settings_cluster_speedometer_vertical">الموضع العمودي لعداد السرعة</string>
     <string name="settings_cluster_speedometer_size">حجم عداد السرعة</string>
     <string name="settings_cluster_speedometer_opacity">عتامة عداد السرعة</string>
-    <string name="settings_jiyue01_profile_experimental">وضع الشاشة الوسطى 6K لسيارة Jiyue 01 (تجريبي)</string>
-    <string name="settings_jiyue01_profile_experimental_description">أبقِ الشريطين العلوي والسفلي للسيارة ظاهرين واضبط CarPlay داخل المنطقة الوسطى بعرض 2160 بكسل من شاشة 6480×960. يُكتشف تلقائيًا على وحدات Jiyue 01 المدعومة؛ اتركه متوقفًا في السيارات الأخرى. يؤدي تطبيق التغيير إلى إعادة توصيل CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">وضع الشاشتين 2 و3 على شاشة 6K لسيارة Jiyue 01 (تجريبي)</string>
+    <string name="settings_jiyue01_profile_experimental_description">أبقِ شريطي السيارة العلوي والسفلي ظاهرين واضبط DiPlay / CarPlay على الشاشتين الثانية والثالثة (من 2160 إلى 6480 بكسل) من لوحة 6480×960، مع ترك الشاشة الأولى دون تغيير. يُكتشف تلقائيًا على وحدات Jiyue 01 المدعومة؛ اتركه متوقفًا في السيارات الأخرى. يؤدي تطبيق التغيير إلى إعادة توصيل CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">ملء شاشة Harman (تجريبي)</string>
     <string name="settings_harman_fullscreen_experimental_description">يتيح لـ CarPlay شغل منطقة اللوحة الجانبية الأصلية في وحدات Harman المدعومة. يُطبّق عند فتح نافذة CarPlay التالية؛ وقد تظهر أخطاء على برامج ثابتة أخرى.</string>

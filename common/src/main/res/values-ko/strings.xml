@@ -1015,8 +1015,8 @@
     <string name="settings_cluster_speedometer_vertical">속도계 세로 위치</string>
     <string name="settings_cluster_speedometer_size">속도계 크기</string>
     <string name="settings_cluster_speedometer_opacity">속도계 불투명도</string>
-    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K 중앙 화면 모드 (실험 기능)</string>
-    <string name="settings_jiyue01_profile_experimental_description">차량의 상단·하단 바를 그대로 표시하고 CarPlay를 6480×960 화면 중앙의 2160픽셀 영역에 맞춥니다. 지원되는 Jiyue 01 헤드 유닛에서는 자동으로 감지됩니다. 다른 차량에서는 꺼 두십시오. 변경 사항을 적용하면 CarPlay가 다시 연결됩니다.</string>
+    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K 2·3 화면 모드 (실험 기능)</string>
+    <string name="settings_jiyue01_profile_experimental_description">차량의 상단·하단 바를 그대로 표시하고 DiPlay / CarPlay를 6480×960 패널의 왼쪽에서 두 번째·세 번째 화면(x=2160–6480)에 맞추며 첫 번째 화면은 건드리지 않습니다. 지원되는 Jiyue 01 헤드 유닛에서는 자동으로 감지됩니다. 다른 차량에서는 꺼 두십시오. 변경 사항을 적용하면 CarPlay가 다시 연결됩니다.</string>
 
     <string name="settings_harman_fullscreen_experimental">Harman 헤드 유닛 전체 화면 (실험 기능)</string>
     <string name="settings_harman_fullscreen_experimental_description">지원되는 Harman 헤드 유닛에서 CarPlay가 OEM 측면 패널 영역까지 차지하도록 합니다. CarPlay 창이 다음에 열릴 때 적용되며, 다른 펌웨어에서는 화면이 잘못 표시될 수 있습니다.</string>

@@ -983,8 +983,8 @@
     <string name="settings_cluster_speedometer_vertical">Hız göstergesi dikey konumu</string>
     <string name="settings_cluster_speedometer_size">Hız göstergesi boyutu</string>
     <string name="settings_cluster_speedometer_opacity">Hız göstergesi opaklığı</string>
-    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K orta ekran modu (deneysel)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Aracın üst ve alt çubuklarını görünür tutun ve CarPlay’i 6480×960 ekranın ortasındaki 2160 piksellik alana sığdırın. Desteklenen Jiyue 01 ana ünitelerinde otomatik algılanır; diğer araçlarda kapalı bırakın. Değişikliği uygulamak CarPlay’i yeniden bağlar.</string>
+    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K ekran 2–3 modu (deneysel)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Aracın üst ve alt çubuklarını görünür tutun ve DiPlay / CarPlay’i 6480×960 panelin 2 ve 3 numaralı ekranlarına (x=2160–6480) yerleştirin; 1. ekrana dokunmayın. Desteklenen Jiyue 01 ana ünitelerinde otomatik algılanır; diğer araçlarda kapalı bırakın. Değişikliği uygulamak CarPlay’i yeniden bağlar.</string>
 
     <string name="settings_harman_fullscreen_experimental">Harman ana ünitesi tam ekran (deneysel)</string>
     <string name="settings_harman_fullscreen_experimental_description">Desteklenen Harman ana ünitelerinde CarPlay\'in OEM yan panel alanını kaplamasına izin verin. CarPlay penceresi bir sonraki açılışında geçerli olur; diğer donanım yazılımları hatalı görüntülenebilir.</string>

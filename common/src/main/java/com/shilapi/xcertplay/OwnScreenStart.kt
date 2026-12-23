@@ -17,15 +17,18 @@ internal object OwnScreenStart {
 
     fun start(activity: Activity, intent: Intent, log: (String) -> Unit = { Log.w(TAG, it) }): Boolean {
         val screen = intent.component?.className?.substringAfterLast('.') ?: "screen"
+        val options = Jiyue01Profile.launchOptions(activity, intent)
         try {
-            activity.startActivity(intent)
+            if (options != null) activity.startActivity(intent, options) else activity.startActivity(intent)
             return true
-        } catch (refused: IllegalArgumentException) {
+        } catch (refused: RuntimeException) {
             log("Opening $screen refused: ${refused.message?.lineSequence()?.firstOrNull()?.take(MAX_MESSAGE)}; " +
                 "retrying in a new task")
         }
         return try {
-            activity.applicationContext.startActivity(Intent(intent).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            val retry = Intent(intent).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            if (options != null) activity.applicationContext.startActivity(retry, options)
+            else activity.applicationContext.startActivity(retry)
             true
         } catch (again: RuntimeException) {
             log("Opening $screen in a new task failed: ${again.javaClass.simpleName}")

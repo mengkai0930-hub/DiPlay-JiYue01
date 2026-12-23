@@ -1027,8 +1027,8 @@
     <string name="settings_cluster_speedometer_vertical">速度表示の上下位置</string>
     <string name="settings_cluster_speedometer_size">速度表示のサイズ</string>
     <string name="settings_cluster_speedometer_opacity">速度表示の不透明度</string>
-    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K センタースクリーンモード（実験的機能）</string>
-    <string name="settings_jiyue01_profile_experimental_description">車両本来の上下バーを表示したまま、CarPlay を 6480×960 スクリーン中央の幅 2160 ピクセルの領域に収めます。対応する Jiyue 01 車載機では自動的に検出されます。ほかの車両ではオフのままにしてください。変更を適用すると CarPlay が再接続されます。</string>
+    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K 2・3画面モード（実験的機能）</string>
+    <string name="settings_jiyue01_profile_experimental_description">車両本来の上下バーを表示したまま、DiPlay / CarPlay を 6480×960 パネルの左から2番目・3番目の画面（x=2160～6480）に収め、1番目の画面には触れません。対応する Jiyue 01 車載機では自動的に検出されます。ほかの車両ではオフのままにしてください。変更を適用すると CarPlay が再接続されます。</string>
 
     <string name="settings_harman_fullscreen_experimental">Harman車載端末の全画面表示（実験的機能）</string>
     <string name="settings_harman_fullscreen_experimental_description">対応するHarman車載端末で、純正サイドパネルの領域までCarPlayを表示します。次回CarPlay画面を開くと反映されます。ほかのファームウェアでは正常に表示されないことがあります。</string>

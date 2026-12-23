@@ -45,6 +45,9 @@ android {
 
 dependencies {
     api(project(":shared"))
+    // Official Simo Companion SDK adaptation kit 1.2.1, supplied by the SimoUniverse author.
+    // Adapter-only integration: no Playback claims and no bundled Host classes.
+    implementation(files("libs/simo-companion-sdk-1.2.1.aar"))
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)

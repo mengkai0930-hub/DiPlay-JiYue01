@@ -1018,8 +1018,8 @@
     <string name="settings_cluster_speedometer_vertical">Position verticale du compteur de vitesse</string>
     <string name="settings_cluster_speedometer_size">Taille du compteur de vitesse</string>
     <string name="settings_cluster_speedometer_opacity">Opacité du compteur de vitesse</string>
-    <string name="settings_jiyue01_profile_experimental">Mode écran central 6K pour Jiyue 01 (expérimental)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Conservez les barres supérieure et inférieure de la voiture et placez CarPlay dans le panneau central de 2160 pixels d’un écran 6480×960. Détecté automatiquement sur les autoradios Jiyue 01 compatibles ; laissez-le désactivé sur les autres voitures. Appliquer une modification reconnecte CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Mode écrans 2 et 3 sur 6K pour Jiyue 01 (expérimental)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Conservez les barres supérieure et inférieure de la voiture et placez DiPlay / CarPlay sur les écrans 2 et 3 (x=2160–6480) du panneau 6480×960, sans toucher à l’écran 1. Détecté automatiquement sur les autoradios Jiyue 01 compatibles ; laissez-le désactivé sur les autres voitures. Appliquer une modification reconnecte CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Plein écran des autoradios Harman (expérimental)</string>
     <string name="settings_harman_fullscreen_experimental_description">Laisse CarPlay occuper la zone du panneau latéral d’origine sur les autoradios Harman compatibles. S’applique à la prochaine ouverture de la fenêtre CarPlay ; d’autres firmwares peuvent mal s’afficher.</string>

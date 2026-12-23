@@ -982,6 +982,8 @@ open class CarPlayHostActivity : ComponentActivity() {
             forwarded = true
             return
         }
+        if (Jiyue01Profile.enabled(this)) SimoCompanionBridge.ensureStarted(applicationContext)
+        Jiyue01Profile.applyRequestedWindowBounds(this)
         val bluetoothState = IntentFilter(BluetoothAdapter.ACTION_STATE_CHANGED)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             registerReceiver(bluetoothOnReceiver, bluetoothState, Context.RECEIVER_NOT_EXPORTED)

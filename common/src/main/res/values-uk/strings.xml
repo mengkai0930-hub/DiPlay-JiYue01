@@ -941,8 +941,8 @@
     <string name="settings_cluster_speedometer_vertical">Положення спідометра по вертикалі</string>
     <string name="settings_cluster_speedometer_size">Розмір спідометра</string>
     <string name="settings_cluster_speedometer_opacity">Непрозорість спідометра</string>
-    <string name="settings_jiyue01_profile_experimental">Режим центрального екрана 6K для Jiyue 01 (експериментально)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Залишайте верхню та нижню панелі автомобіля видимими й вписуйте CarPlay у центральну область шириною 2160 пікселів екрана 6480×960. На підтримуваних головних пристроях Jiyue 01 режим визначається автоматично; на інших авто залишайте його вимкненим. Застосування зміни перепідключає CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Режим екранів 2 і 3 на 6K для Jiyue 01 (експериментально)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Залишайте верхню та нижню панелі автомобіля видимими й розміщуйте DiPlay / CarPlay на екранах 2 і 3 (x=2160–6480) панелі 6480×960, не змінюючи екран 1. На підтримуваних головних пристроях Jiyue 01 режим визначається автоматично; на інших авто залишайте його вимкненим. Застосування зміни перепідключає CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Повний екран Harman (експериментально)</string>
     <string name="settings_harman_fullscreen_experimental_description">Дозволяє CarPlay зайняти область штатної бічної панелі на сумісних пристроях Harman. Застосовується під час наступного відкриття вікна CarPlay; на інших прошивках можливі помилки відображення.</string>

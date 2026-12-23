@@ -26,6 +26,8 @@
         <package android:name="com.jidu.capservice" />
         <package android:name="com.jidu.map" />
         <package android:name="com.jiduauto.app" />
+        <!-- SimoUniverse Host for the Companion SDK adapter channel. -->
+        <package android:name="com.jidu.media.universe" />
         <!-- Opt-in (#1450): Android's own Bluetooth player, asked to take audio focus back. -->
         <package android:name="com.android.bluetooth" />
         <intent>
@@ -202,6 +204,22 @@
             <meta-data
                 android:name="android.accessibilityservice"
                 android:resource="@xml/usb_auto_confirm_service_config" />
+        </service>
+
+        <!-- Simo Companion SDK 1.2.1: non-media Adapter discovery only. No Playback service
+             is declared; DiPlay does not claim media session, lyrics or audio arbitration. -->
+        <service
+            android:name="com.shilapi.xcertplay.SimoCompanionDiscoverService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="kmp.buquee.simo.companion.adapter.DISCOVER" />
+            </intent-filter>
+            <meta-data
+                android:name="kmp.buquee.simo.companion.adapter.PROTOCOL"
+                android:value="1" />
+            <meta-data
+                android:name="kmp.buquee.simo.companion.adapter.CAPABILITIES"
+                android:value="0" />
         </service>
     </application>
 

@@ -1028,8 +1028,8 @@
     <string name="settings_cluster_speedometer_vertical">Speedometer vertical position</string>
     <string name="settings_cluster_speedometer_size">Speedometer size</string>
     <string name="settings_cluster_speedometer_opacity">Speedometer opacity</string>
-    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K center-screen mode (experimental)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Keep the car’s own top and bottom bars visible and fit CarPlay into the centre 2160-pixel pane of a 6480×960 screen. Detected automatically on supported Jiyue 01 head units; leave it off on other cars. Applying a change reconnects CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Jiyue 01 / 6K screens 2–3 mode (experimental)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Keep the car’s own top and bottom bars visible and fit DiPlay / CarPlay across screens 2 and 3 (x=2160–6480) of the 6480×960 panel, leaving screen 1 untouched. Detected automatically on supported Jiyue 01 head units; leave it off on other cars. Applying a change reconnects CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Harman head-unit full screen (experimental)</string>
     <string name="settings_harman_fullscreen_experimental_description">Let CarPlay occupy the OEM side-panel area on supported Harman head units. Applies when the CarPlay window next opens; other firmware may display incorrectly.</string>

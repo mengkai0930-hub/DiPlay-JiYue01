@@ -1,6 +1,7 @@
 package com.shilapi.xcertplay
 
 import android.os.Handler
+import android.view.Gravity
 import android.view.View
 import com.shilapi.xcertplay.airplay.AirPlayConfig
 import com.shilapi.xcertplay.airplay.AirPlayIdentity
@@ -39,22 +40,23 @@ class CarPlayHostJiyue01Test {
         (get("mainHandler") as Handler).removeCallbacksAndMessages(null)
         (get("teardownExecutor") as ExecutorService).shutdownNow()
         (get("airPlayCommandExecutor") as ExecutorService).shutdownNow()
+        Jiyue01Profile.setEnabled(activity, false)
     }
 
-    @Test fun theProfileNegotiatesTheCentrePaneWithLogicalPhysicalSize() {
-        val config = createConfig(2160, 760)
-        assertEquals(2160, config.main.widthPixels)
+    @Test fun theProfileNegotiatesTwoScreensWithDoublePhysicalWidth() {
+        val config = createConfig(4320, 760)
+        assertEquals(4320, config.main.widthPixels)
         assertEquals(760, config.main.heightPixels)
-        assertEquals(300, config.main.widthPhysicalMm)
+        assertEquals(600, config.main.widthPhysicalMm)
         assertEquals(106, config.main.heightPhysicalMm)
         assertNull(config.main.viewAreas)
         assertNull(get("pendingViewAreas"))
     }
 
-    @Test fun videoAndTouchGeometryUseTheSameCentredPane() {
+    @Test fun videoAndTouchGeometryUseScreensTwoAndThree() {
         val pane = Jiyue01Profile.pane(6480, 960)!!
         set("sessionDisplay", CarPlaySessionDisplay(
-            width = 2160,
+            width = 4320,
             height = 760,
             rotation = 0,
             hideTopBar = false,
@@ -64,16 +66,29 @@ class CarPlayHostJiyue01Test {
             statusBarShown = true,
             jiyuePane = pane,
         ))
-        assertEquals(CarPlayVideoLayout(2160f, 80f, 2160f, 760f), contentRect(6480, 960))
-        // If Android already gave DiPlay only the centre window, it keeps that width and only
-        // leaves the car's top and bottom strips free.
-        assertEquals(CarPlayVideoLayout(0f, 80f, 2160f, 760f), contentRect(2160, 960))
-        // A resized single-pane window letterboxes inside its pane instead of being stretched.
+        assertEquals(CarPlayVideoLayout(2160f, 80f, 4320f, 760f), contentRect(6480, 960))
+        // The requested task has its own bounds at x=2160..6480, so locally it starts at x=0.
+        assertEquals(CarPlayVideoLayout(0f, 80f, 4320f, 760f), contentRect(4320, 960))
+        // If the window later shrinks to screen 3 alone while the session still carries the
+        // 4320-wide canvas, it is letterboxed inside that pane without horizontal distortion.
+        assertEquals(CarPlayVideoLayout(0f, 270f, 2160f, 380f), contentRect(2160, 960))
+        // A resized window letterboxes inside its pane instead of being stretched.
         val smaller = contentRect(1920, 960)!!
         assertEquals(0f, smaller.left, 0.01f)
         assertEquals(1920f, smaller.width, 0.01f)
-        assertEquals(2160f / 760f * smaller.height, smaller.width, 0.05f)
+        assertEquals(4320f / 760f * smaller.height, smaller.width, 0.05f)
         assertEquals(80f + (760f - smaller.height) / 2f, smaller.top, 0.05f)
+    }
+
+    @Test fun theHostWindowRequestsTheRightHandTwoScreenBounds() {
+        Jiyue01Profile.setEnabled(activity, true)
+        Jiyue01Profile.applyRequestedWindowBounds(activity)
+        val attributes = activity.window.attributes
+        assertEquals(4320, attributes.width)
+        assertEquals(960, attributes.height)
+        assertEquals(2160, attributes.x)
+        assertEquals(0, attributes.y)
+        assertEquals(Gravity.TOP or Gravity.START, attributes.gravity)
     }
 
     @Test fun theProfileKeepsSystemBarsAndIgnoresHarmansOptInBit() {

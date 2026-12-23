@@ -437,6 +437,10 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             openProjection(); finish(); return
         }
         scheduleBackgroundUpdateChecks()
+        if (Jiyue01Profile.enabled(this)) {
+            Jiyue01Profile.applyRequestedWindowBounds(this)
+            SimoCompanionBridge.ensureStarted(applicationContext)
+        }
         availableUpdate = UpdateAvailability.available(this, version())
         enforceInterfaceSize()
         refreshAppearance()

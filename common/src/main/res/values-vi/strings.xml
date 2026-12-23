@@ -1009,8 +1009,8 @@
     <string name="settings_cluster_speedometer_vertical">Vị trí dọc của đồng hồ tốc độ</string>
     <string name="settings_cluster_speedometer_size">Kích thước đồng hồ tốc độ</string>
     <string name="settings_cluster_speedometer_opacity">Độ mờ đục của đồng hồ tốc độ</string>
-    <string name="settings_jiyue01_profile_experimental">Chế độ màn hình giữa 6K cho Jiyue 01 (thử nghiệm)</string>
-    <string name="settings_jiyue01_profile_experimental_description">Giữ nguyên thanh trên và dưới của xe, đồng thời đưa CarPlay vừa vào vùng giữa rộng 2160 pixel của màn hình 6480×960. Tự động nhận diện trên các đầu xe Jiyue 01 được hỗ trợ; hãy tắt trên xe khác. Áp dụng thay đổi sẽ kết nối lại CarPlay.</string>
+    <string name="settings_jiyue01_profile_experimental">Chế độ màn hình 2–3 trên 6K cho Jiyue 01 (thử nghiệm)</string>
+    <string name="settings_jiyue01_profile_experimental_description">Giữ nguyên thanh trên và dưới của xe, đồng thời đưa DiPlay / CarPlay lên màn hình thứ 2 và 3 (x=2160–6480) của bảng 6480×960, không thay đổi màn hình thứ nhất. Tự động nhận diện trên các đầu xe Jiyue 01 được hỗ trợ; hãy tắt trên xe khác. Áp dụng thay đổi sẽ kết nối lại CarPlay.</string>
 
     <string name="settings_harman_fullscreen_experimental">Toàn màn hình trên hệ thống giải trí Harman (thử nghiệm)</string>
     <string name="settings_harman_fullscreen_experimental_description">Cho phép CarPlay chiếm vùng bảng bên của nhà sản xuất trên các hệ thống giải trí Harman được hỗ trợ. Áp dụng vào lần tới cửa sổ CarPlay mở; firmware khác có thể hiển thị sai.</string>
